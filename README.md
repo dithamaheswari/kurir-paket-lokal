@@ -15,7 +15,7 @@ Aplikasi manajemen jasa kurir lokal berbasis Flutter untuk mencatat penerimaan p
 4. **Lacak Resi & QR Scanner:** Pencarian paket berdasarkan nomor resi melalui input manual atau pemindaian kamera (`mobile_scanner`).
 
 ## Aturan Bisnis
-- **Berat Volume (kg):** `(panjang * lebar * tinggi) / 6000.0`
+- **Berat Volume (kg):** `(panjang * lebar * tinggi) / 6.000`
 - **Berat Ditagih (kg):** Nilai maksimum antara `beratAsli` dan `beratVolume`, dibulatkan ke atas ke `1 kg` terdekat (`ceil()`).
 - **Tarif Pengiriman:**
   - Dalam Kota: `Rp10.000 / kg`
