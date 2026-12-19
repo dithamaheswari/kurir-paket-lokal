@@ -40,22 +40,22 @@ Halaman utama untuk melihat daftar paket dan ringkasan data pengiriman.
 ### 2. Form Penerimaan Paket
 Halaman untuk memasukkan data pengirim, penerima, alamat tujuan, berat, dimensi, dan zona pengiriman.
 
-![Form Penerimaan Paket](docs/screenshot_22.png)
+<img src="docs/screenshot_22.png" width="300">
 
 ### 3. Detail Paket dan QR Code
 Menampilkan nomor resi, QR Code, informasi pengiriman, berat paket, dan total ongkos kirim.
 
-![Detail Paket](docs/screenshot_33.png)
+<img src="docs/screenshot_33.png" width="300">
 
 ### 4. Riwayat Status Pengiriman
 Menampilkan riwayat perubahan status paket dari Diterima, Dikirim, hingga Sampai beserta waktu perubahan.
 
-![Riwayat Status](docs/screenshot_44.png)
+<img src="docs/screenshot_44.png" width="300">
 
 ### 5. Lacak Resi
 Fitur pencarian paket berdasarkan nomor resi untuk melihat informasi dan status pengiriman.
 
-![Lacak Resi](docs/screenshot_55.png)
+<img src="docs/screenshot_55.png" width="300">
 
 ### 6. Scan QR Resi
 Fitur pemindaian QR Code menggunakan kamera HP untuk mencari nomor resi paket.
