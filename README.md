@@ -35,7 +35,7 @@ flutter run
 ### 1. Dashboard
 Halaman utama untuk melihat daftar paket dan ringkasan data pengiriman.
 
-![Dashboard](docs/screenshot_1.png)
+<img src="docs/Screenshot_1.png" width="300">
 
 ### 2. Form Penerimaan Paket
 Halaman untuk memasukkan data pengirim, penerima, alamat tujuan, berat, dimensi, dan zona pengiriman.
@@ -60,4 +60,4 @@ Fitur pencarian paket berdasarkan nomor resi untuk melihat informasi dan status 
 ### 6. Scan QR Resi
 Fitur pemindaian QR Code menggunakan kamera HP untuk mencari nomor resi paket.
 
-![Scan QR Resi](docs/screenshot_6.png)
+<img src="docs/screenshot_6.png" width="300">
