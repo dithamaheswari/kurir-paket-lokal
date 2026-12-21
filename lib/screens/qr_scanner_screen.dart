@@ -10,9 +10,24 @@ class QrScannerScreen extends StatefulWidget {
 }
 
 class _QrScannerScreenState extends State<QrScannerScreen> {
-  final MobileScannerController _controller = MobileScannerController();
+  // 1. Matikan autoStart agar tidak bentrok dengan animasi & pop-up izin
+  final MobileScannerController _controller = MobileScannerController(
+    autoStart: false,
+  );
   final TextEditingController _manualCtrl = TextEditingController();
   bool _handled = false;
+
+  // 2. Jalankan kamera setelah layar benar-benar siap
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) async {
+      await Future<void>.delayed(const Duration(milliseconds: 300));
+      if (mounted) {
+        await _controller.start();
+      }
+    });
+  }
 
   @override
   void dispose() {
@@ -52,12 +67,14 @@ class _QrScannerScreenState extends State<QrScannerScreen> {
                 MobileScanner(
                   controller: _controller,
                   onDetect: _onDetect,
-                  errorBuilder: (context, error, child) {
+                  errorBuilder: (context, error) {
+                    final detail = error.errorDetails?.message;
                     return Center(
                       child: Padding(
                         padding: const EdgeInsets.all(24),
                         child: Text(
-                          'Kamera tidak tersedia (${error.errorCode.name}).\n'
+                          'Kamera tidak tersedia (${error.errorCode.name}).'
+                          '${detail != null ? '\nDetail: $detail' : ''}\n'
                           'Gunakan input manual di bawah.',
                           textAlign: TextAlign.center,
                         ),
